@@ -1,0 +1,20 @@
+# Modelos y orquestación
+langchain>=0.3
+langchain-core>=0.3
+langchain-anthropic>=0.3
+langchain-community>=0.3
+langgraph>=0.2
+
+# RAG: embeddings + vector store
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+
+# Dataset
+datasets>=2.20
+
+# Agente: tool de búsqueda web
+tavily-python>=0.5
+
+# Evaluación y utilidades
+pydantic>=2.7
+pandas>=2.2
